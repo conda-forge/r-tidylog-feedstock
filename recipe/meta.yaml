@@ -3,7 +3,7 @@
 
 package:
   name: r-tidylog
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 71275df6157b1242cf0a222e1834e9e94df49d10143dd1e6c007ea79b7027719
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
